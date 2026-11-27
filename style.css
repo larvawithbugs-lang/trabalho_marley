@@ -47,10 +47,7 @@ header {
   align-items: center;
   text-align: center;
   padding: 2.25rem 1rem;
-  background-image:url(fundo.jpg);
-  background-size: cover;
-  background-position: center;
- 
+  background-image: url("img/fundo.jpg");
 }
  
 header h1 {
@@ -94,10 +91,8 @@ footer {
   padding: 1.5rem 1rem;
   text-align: center;
   font-size: 0.9rem;
-  background-image:
-    linear-gradient(rgba(45, 69, 86, 0.82), rgba(45, 69, 86, 0.82)),
-    url(fundo.jpg);
-  background-size: cover;
+  background-image: url("img/fundo.jpg");
+  
   background-position: center;
 }
  
